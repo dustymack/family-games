@@ -1,0 +1,1824 @@
+[
+ {
+  "id": "dominion-dark-ages",
+  "name": "Dominion: Dark Ages",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 13,
+  "genre": "Strategy",
+  "tags": [
+   "deck-building",
+   "expansion"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": "Expansion: needs a base Dominion set"
+ },
+ {
+  "id": "dominion",
+  "name": "Dominion",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 13,
+  "genre": "Strategy",
+  "tags": [
+   "deck-building"
+  ],
+  "photo": "IMG_10000141126",
+  "notes": "Unsure which Dominion set this is"
+ },
+ {
+  "id": "captain-sonar",
+  "name": "Captain Sonar",
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "minTime": 45,
+  "maxTime": 60,
+  "minAge": 14,
+  "genre": "Strategy",
+  "tags": [
+   "team",
+   "real-time",
+   "submarines"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "harry-potter-labyrinth",
+  "name": "Harry Potter Labyrinth",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 20,
+  "maxTime": 30,
+  "minAge": 7,
+  "genre": "Family",
+  "tags": [
+   "maze",
+   "tile-sliding",
+   "Harry Potter"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "ticket-to-ride",
+  "name": "Ticket to Ride",
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "minTime": 30,
+  "maxTime": 60,
+  "minAge": 8,
+  "genre": "Family",
+  "tags": [
+   "trains",
+   "route-building",
+   "gateway"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "ticket-to-ride-europe",
+  "name": "Ticket to Ride: Europe",
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "minTime": 30,
+  "maxTime": 60,
+  "minAge": 8,
+  "genre": "Family",
+  "tags": [
+   "trains",
+   "route-building"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "risk-the-lord-of-the-rings-trilogy-edition",
+  "name": "Risk: The Lord of the Rings Trilogy Edition",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 120,
+  "maxTime": 180,
+  "minAge": 10,
+  "genre": "Strategy",
+  "tags": [
+   "war",
+   "area control",
+   "Lord of the Rings",
+   "long"
+  ],
+  "photo": "IMG_10000141125",
+  "notes": ""
+ },
+ {
+  "id": "risk-dune",
+  "name": "Risk: Dune",
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "minTime": 60,
+  "maxTime": 120,
+  "minAge": 10,
+  "genre": "Strategy",
+  "tags": [
+   "war",
+   "area control",
+   "Dune",
+   "long"
+  ],
+  "photo": "IMG_10000141125",
+  "notes": ""
+ },
+ {
+  "id": "lionheart",
+  "name": "Lionheart",
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "minTime": 60,
+  "maxTime": 60,
+  "minAge": 10,
+  "genre": "Strategy",
+  "tags": [
+   "war",
+   "medieval",
+   "two-player"
+  ],
+  "photo": "IMG_10000141132",
+  "notes": "From the makers of Risk"
+ },
+ {
+  "id": "axis-and-allies-1942-second-edition",
+  "name": "Axis & Allies 1942 (Second Edition)",
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "minTime": 180,
+  "maxTime": 240,
+  "minAge": 12,
+  "genre": "Strategy",
+  "tags": [
+   "war",
+   "WWII",
+   "long"
+  ],
+  "photo": "IMG_10000141125",
+  "notes": ""
+ },
+ {
+  "id": "axis-and-allies-milton-bradley-gamemaster",
+  "name": "Axis & Allies (Milton Bradley Gamemaster)",
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "minTime": 240,
+  "maxTime": 360,
+  "minAge": 12,
+  "genre": "Strategy",
+  "tags": [
+   "war",
+   "WWII",
+   "classic",
+   "long"
+  ],
+  "photo": "IMG_10000141125",
+  "notes": ""
+ },
+ {
+  "id": "pandemic",
+  "name": "Pandemic",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 45,
+  "maxTime": 45,
+  "minAge": 8,
+  "genre": "Cooperative",
+  "tags": [
+   "co-op",
+   "disease fighting"
+  ],
+  "photo": "IMG_10000141125",
+  "notes": ""
+ },
+ {
+  "id": "castle-panic",
+  "name": "Castle Panic",
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "minTime": 60,
+  "maxTime": 60,
+  "minAge": 10,
+  "genre": "Cooperative",
+  "tags": [
+   "co-op",
+   "tower defense"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": ""
+ },
+ {
+  "id": "harry-potter-hogwarts-battle",
+  "name": "Harry Potter: Hogwarts Battle",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 30,
+  "maxTime": 60,
+  "minAge": 11,
+  "genre": "Cooperative",
+  "tags": [
+   "co-op",
+   "deck-building",
+   "Harry Potter",
+   "campaign"
+  ],
+  "photo": "IMG_10000141132",
+  "notes": ""
+ },
+ {
+  "id": "exit-the-lord-of-the-rings-shadows-over-middle-earth",
+  "name": "Exit: The Lord of the Rings – Shadows over Middle-earth",
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "minTime": 45,
+  "maxTime": 90,
+  "minAge": 10,
+  "genre": "Puzzle",
+  "tags": [
+   "escape room",
+   "co-op",
+   "one-time play",
+   "Lord of the Rings"
+  ],
+  "photo": "IMG_10000141132",
+  "notes": ""
+ },
+ {
+  "id": "escape-room-the-game",
+  "name": "Escape Room: The Game",
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "minTime": 60,
+  "maxTime": 60,
+  "minAge": 16,
+  "genre": "Puzzle",
+  "tags": [
+   "escape room",
+   "co-op",
+   "timer"
+  ],
+  "photo": "IMG_10000141125",
+  "notes": ""
+ },
+ {
+  "id": "munchkin-deluxe",
+  "name": "Munchkin Deluxe",
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "minTime": 60,
+  "maxTime": 120,
+  "minAge": 10,
+  "genre": "Card",
+  "tags": [
+   "take-that",
+   "dungeon crawl",
+   "humor"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": ""
+ },
+ {
+  "id": "munchkin-legends-deluxe",
+  "name": "Munchkin Legends Deluxe",
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "minTime": 60,
+  "maxTime": 120,
+  "minAge": 10,
+  "genre": "Card",
+  "tags": [
+   "take-that",
+   "mythology",
+   "humor"
+  ],
+  "photo": "IMG_10000141125",
+  "notes": ""
+ },
+ {
+  "id": "7-wonders",
+  "name": "7 Wonders",
+  "minPlayers": 3,
+  "maxPlayers": 7,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 10,
+  "genre": "Strategy",
+  "tags": [
+   "card drafting",
+   "civilization",
+   "big group"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": "Expansions owned: Cities, Leaders, Armada"
+ },
+ {
+  "id": "kingdomino",
+  "name": "Kingdomino",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 8,
+  "genre": "Family",
+  "tags": [
+   "tile-laying",
+   "quick",
+   "gateway"
+  ],
+  "photo": "IMG_10000141128",
+  "notes": ""
+ },
+ {
+  "id": "summer-camp",
+  "name": "Summer Camp",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 30,
+  "maxTime": 45,
+  "minAge": 10,
+  "genre": "Family",
+  "tags": [
+   "deck-building",
+   "racing"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": ""
+ },
+ {
+  "id": "carcassonne-the-ark-of-the-covenant",
+  "name": "Carcassonne: The Ark of the Covenant",
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "minTime": 45,
+  "maxTime": 45,
+  "minAge": 10,
+  "genre": "Family",
+  "tags": [
+   "tile-laying"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "catan-cities-and-knights",
+  "name": "Catan: Cities & Knights",
+  "minPlayers": 3,
+  "maxPlayers": 4,
+  "minTime": 90,
+  "maxTime": 120,
+  "minAge": 12,
+  "genre": "Strategy",
+  "tags": [
+   "trading",
+   "expansion",
+   "long"
+  ],
+  "photo": "IMG_10000141128",
+  "notes": "Expansion: needs base Catan"
+ },
+ {
+  "id": "blockers",
+  "name": "Blockers!",
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 8,
+  "genre": "Family",
+  "tags": [
+   "abstract",
+   "blocking"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": ""
+ },
+ {
+  "id": "dynasty",
+  "name": "Dynasty",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 8,
+  "genre": "Card",
+  "tags": [
+   "card & board game"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": ""
+ },
+ {
+  "id": "mastermind",
+  "name": "Mastermind",
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 8,
+  "genre": "Classic",
+  "tags": [
+   "code-breaking",
+   "two-player",
+   "deduction"
+  ],
+  "photo": "IMG_10000141128",
+  "notes": ""
+ },
+ {
+  "id": "connect-4",
+  "name": "Connect 4",
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "minTime": 10,
+  "maxTime": 10,
+  "minAge": 6,
+  "genre": "Classic",
+  "tags": [
+   "two-player",
+   "quick",
+   "abstract"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": "Two copies"
+ },
+ {
+  "id": "monopoly-builder",
+  "name": "Monopoly Builder",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 60,
+  "maxTime": 60,
+  "minAge": 8,
+  "genre": "Family",
+  "tags": [
+   "trading",
+   "Monopoly"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "star-wars-monopoly",
+  "name": "Star Wars Monopoly",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 60,
+  "maxTime": 120,
+  "minAge": 8,
+  "genre": "Family",
+  "tags": [
+   "Monopoly",
+   "Star Wars",
+   "long"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "anti-monopoly",
+  "name": "Anti-Monopoly",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 60,
+  "maxTime": 120,
+  "minAge": 8,
+  "genre": "Family",
+  "tags": [
+   "Monopoly",
+   "long"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "the-princess-bride-opoly",
+  "name": "The Princess Bride-opoly",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 60,
+  "maxTime": 120,
+  "minAge": 8,
+  "genre": "Family",
+  "tags": [
+   "Monopoly",
+   "Princess Bride",
+   "long"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "monopoly-grab-and-go",
+  "name": "Monopoly Grab & Go",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 60,
+  "maxTime": 60,
+  "minAge": 8,
+  "genre": "Family",
+  "tags": [
+   "Monopoly",
+   "travel"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "codenames",
+  "name": "Codenames",
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 14,
+  "genre": "Party",
+  "tags": [
+   "word",
+   "teams",
+   "deduction"
+  ],
+  "photo": "IMG_10000141136",
+  "notes": ""
+ },
+ {
+  "id": "qwirkle",
+  "name": "Qwirkle",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 45,
+  "maxTime": 45,
+  "minAge": 6,
+  "genre": "Family",
+  "tags": [
+   "abstract",
+   "tile-laying",
+   "matching"
+  ],
+  "photo": "IMG_10000141138",
+  "notes": ""
+ },
+ {
+  "id": "secret-hitler",
+  "name": "Secret Hitler",
+  "minPlayers": 5,
+  "maxPlayers": 10,
+  "minTime": 45,
+  "maxTime": 45,
+  "minAge": 13,
+  "genre": "Party",
+  "tags": [
+   "social deduction",
+   "hidden roles",
+   "teams"
+  ],
+  "photo": "IMG_10000141126",
+  "notes": ""
+ },
+ {
+  "id": "one-night-ultimate-werewolf",
+  "name": "One Night Ultimate Werewolf",
+  "minPlayers": 3,
+  "maxPlayers": 10,
+  "minTime": 10,
+  "maxTime": 10,
+  "minAge": 9,
+  "genre": "Party",
+  "tags": [
+   "social deduction",
+   "hidden roles",
+   "quick"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "werewords",
+  "name": "Werewords",
+  "minPlayers": 4,
+  "maxPlayers": 10,
+  "minTime": 10,
+  "maxTime": 10,
+  "minAge": 8,
+  "genre": "Party",
+  "tags": [
+   "word",
+   "social deduction",
+   "app"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "im-a-little-crabby",
+  "name": "I'm a Little Crabby",
+  "minPlayers": 3,
+  "maxPlayers": 8,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 8,
+  "genre": "Party",
+  "tags": [
+   "hidden roles",
+   "hand signals",
+   "teams"
+  ],
+  "photo": "IMG_10000141128",
+  "notes": ""
+ },
+ {
+  "id": "the-oregon-trail-card-game",
+  "name": "The Oregon Trail Card Game",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 12,
+  "genre": "Card",
+  "tags": [
+   "co-op",
+   "humor"
+  ],
+  "photo": "IMG_10000141133",
+  "notes": ""
+ },
+ {
+  "id": "story-war",
+  "name": "Story War",
+  "minPlayers": 2,
+  "maxPlayers": 12,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 10,
+  "genre": "Party",
+  "tags": [
+   "storytelling",
+   "arguing"
+  ],
+  "photo": "IMG_10000141133",
+  "notes": ""
+ },
+ {
+  "id": "dungeons-and-dragons-starter-set",
+  "name": "Dungeons & Dragons Starter Set",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 120,
+  "maxTime": 120,
+  "minAge": 12,
+  "genre": "RPG",
+  "tags": [
+   "role-playing",
+   "storytelling",
+   "campaign"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": "Plus D&D books on the shelf"
+ },
+ {
+  "id": "magic-the-gathering",
+  "name": "Magic: The Gathering",
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "minTime": 20,
+  "maxTime": 60,
+  "minAge": 13,
+  "genre": "Card",
+  "tags": [
+   "trading card game",
+   "two-player",
+   "deck-building"
+  ],
+  "photo": "IMG_10000141135",
+  "notes": ""
+ },
+ {
+  "id": "pokemon-trading-card-game",
+  "name": "Pokémon Trading Card Game",
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 6,
+  "genre": "Card",
+  "tags": [
+   "trading card game",
+   "two-player",
+   "Pokémon"
+  ],
+  "photo": "IMG_10000141136",
+  "notes": ""
+ },
+ {
+  "id": "hedbanz-pokemon",
+  "name": "Hedbanz: Pokémon",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 7,
+  "genre": "Kids",
+  "tags": [
+   "guessing",
+   "Pokémon"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "cards-against-humanity-family-edition",
+  "name": "Cards Against Humanity: Family Edition",
+  "minPlayers": 4,
+  "maxPlayers": 20,
+  "minTime": 30,
+  "maxTime": 90,
+  "minAge": 8,
+  "genre": "Party",
+  "tags": [
+   "fill-in-the-blank",
+   "humor",
+   "big group"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "cards-against-humanity-fourth-expansion",
+  "name": "Cards Against Humanity: Fourth Expansion",
+  "minPlayers": 4,
+  "maxPlayers": 20,
+  "minTime": 30,
+  "maxTime": 90,
+  "minAge": 17,
+  "genre": "Party",
+  "tags": [
+   "adults only",
+   "expansion",
+   "fill-in-the-blank"
+  ],
+  "photo": "IMG_10000141135",
+  "notes": "Expansion for the original adult game"
+ },
+ {
+  "id": "cards-christians-like",
+  "name": "Cards Christians Like",
+  "minPlayers": 3,
+  "maxPlayers": 20,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 13,
+  "genre": "Party",
+  "tags": [
+   "fill-in-the-blank",
+   "humor",
+   "big group"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "bad-people",
+  "name": "Bad People",
+  "minPlayers": 3,
+  "maxPlayers": 10,
+  "minTime": 30,
+  "maxTime": 60,
+  "minAge": 17,
+  "genre": "Party",
+  "tags": [
+   "adults only",
+   "voting",
+   "humor"
+  ],
+  "photo": "IMG_10000141135",
+  "notes": ""
+ },
+ {
+  "id": "lets-hit-each-other-with-fake-swords",
+  "name": "Let's Hit Each Other With Fake Swords",
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 7,
+  "genre": "Party",
+  "tags": [
+   "active",
+   "silly",
+   "quick"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": ""
+ },
+ {
+  "id": "poetry-for-neanderthals",
+  "name": "Poetry for Neanderthals",
+  "minPlayers": 2,
+  "maxPlayers": 12,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 7,
+  "genre": "Party",
+  "tags": [
+   "word",
+   "teams",
+   "silly"
+  ],
+  "photo": "IMG_10000141126",
+  "notes": ""
+ },
+ {
+  "id": "exploding-kittens",
+  "name": "Exploding Kittens",
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 7,
+  "genre": "Card",
+  "tags": [
+   "take-that",
+   "quick",
+   "humor"
+  ],
+  "photo": "IMG_10000141133",
+  "notes": ""
+ },
+ {
+  "id": "zombie-kittens",
+  "name": "Zombie Kittens",
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 7,
+  "genre": "Card",
+  "tags": [
+   "take-that",
+   "quick",
+   "humor"
+  ],
+  "photo": "IMG_10000141138",
+  "notes": ""
+ },
+ {
+  "id": "cranium",
+  "name": "Cranium",
+  "minPlayers": 4,
+  "maxPlayers": 16,
+  "minTime": 60,
+  "maxTime": 60,
+  "minAge": 16,
+  "genre": "Party",
+  "tags": [
+   "teams",
+   "drawing",
+   "acting",
+   "trivia"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": ""
+ },
+ {
+  "id": "guesstures",
+  "name": "Guesstures",
+  "minPlayers": 4,
+  "maxPlayers": 10,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 12,
+  "genre": "Party",
+  "tags": [
+   "charades",
+   "teams",
+   "acting"
+  ],
+  "photo": "IMG_10000141125",
+  "notes": "Classic teal box"
+ },
+ {
+  "id": "guesstures-newer-edition",
+  "name": "Guesstures (newer edition)",
+  "minPlayers": 4,
+  "maxPlayers": 10,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 8,
+  "genre": "Party",
+  "tags": [
+   "charades",
+   "teams",
+   "acting"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": ""
+ },
+ {
+  "id": "taboo",
+  "name": "Taboo",
+  "minPlayers": 4,
+  "maxPlayers": 10,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 13,
+  "genre": "Party",
+  "tags": [
+   "word",
+   "teams"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "speak-out",
+  "name": "Speak Out",
+  "minPlayers": 4,
+  "maxPlayers": 10,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 16,
+  "genre": "Party",
+  "tags": [
+   "mouthpiece",
+   "silly",
+   "teams"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "speak-out-kids-vs-parents",
+  "name": "Speak Out: Kids vs Parents",
+  "minPlayers": 4,
+  "maxPlayers": 10,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 8,
+  "genre": "Party",
+  "tags": [
+   "mouthpiece",
+   "silly",
+   "teams",
+   "kids vs adults"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": ""
+ },
+ {
+  "id": "the-buzzer",
+  "name": "The Buzzer",
+  "minPlayers": 3,
+  "maxPlayers": 8,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 8,
+  "genre": "Party",
+  "tags": [
+   "buzzer",
+   "quick-thinking"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "quelf",
+  "name": "Quelf",
+  "minPlayers": 3,
+  "maxPlayers": 8,
+  "minTime": 60,
+  "maxTime": 60,
+  "minAge": 14,
+  "genre": "Party",
+  "tags": [
+   "silly",
+   "stunts",
+   "trivia"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "twister",
+  "name": "Twister",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 6,
+  "genre": "Active",
+  "tags": [
+   "active",
+   "classic"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": ""
+ },
+ {
+  "id": "the-box-of-absurd-obstacles",
+  "name": "The Box of Absurd Obstacles",
+  "minPlayers": 3,
+  "maxPlayers": 10,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 6,
+  "genre": "Party",
+  "tags": [
+   "stunts",
+   "silly",
+   "active"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "christmas-scavenger-hunt",
+  "name": "Christmas Scavenger Hunt",
+  "minPlayers": 2,
+  "maxPlayers": 20,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 6,
+  "genre": "Kids",
+  "tags": [
+   "holiday",
+   "active"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "kids-create-absurdity",
+  "name": "Kids Create Absurdity",
+  "minPlayers": 3,
+  "maxPlayers": 20,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 6,
+  "genre": "Party",
+  "tags": [
+   "fill-in-the-blank",
+   "kid-friendly",
+   "humor"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": ""
+ },
+ {
+  "id": "stupid-deaths",
+  "name": "Stupid Deaths",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 12,
+  "genre": "Party",
+  "tags": [
+   "trivia",
+   "dark humor"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": ""
+ },
+ {
+  "id": "what-do-you-meme-the-office-edition",
+  "name": "What Do You Meme?: The Office Edition",
+  "minPlayers": 3,
+  "maxPlayers": 20,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 17,
+  "genre": "Party",
+  "tags": [
+   "captions",
+   "humor",
+   "The Office"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": ""
+ },
+ {
+  "id": "sriracha-the-game",
+  "name": "Sriracha: The Game",
+  "minPlayers": 3,
+  "maxPlayers": 8,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 10,
+  "genre": "Party",
+  "tags": [
+   "card game"
+  ],
+  "photo": "IMG_10000141132",
+  "notes": ""
+ },
+ {
+  "id": "pencil-nose",
+  "name": "Pencil Nose",
+  "minPlayers": 3,
+  "maxPlayers": 8,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 8,
+  "genre": "Party",
+  "tags": [
+   "drawing",
+   "silly"
+  ],
+  "photo": "IMG_10000141130",
+  "notes": ""
+ },
+ {
+  "id": "face-it-challenge-the-tonight-show",
+  "name": "Face It Challenge (The Tonight Show)",
+  "minPlayers": 3,
+  "maxPlayers": 10,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 8,
+  "genre": "Party",
+  "tags": [
+   "faces",
+   "silly",
+   "Jimmy Fallon"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": ""
+ },
+ {
+  "id": "rapidoodle",
+  "name": "Rapidoodle",
+  "minPlayers": 3,
+  "maxPlayers": 8,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 8,
+  "genre": "Party",
+  "tags": [
+   "drawing",
+   "speed"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": ""
+ },
+ {
+  "id": "scattergories",
+  "name": "Scattergories",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 12,
+  "genre": "Party",
+  "tags": [
+   "word",
+   "categories",
+   "classic"
+  ],
+  "photo": "IMG_10000141132",
+  "notes": ""
+ },
+ {
+  "id": "catch-phrase",
+  "name": "Catch Phrase",
+  "minPlayers": 4,
+  "maxPlayers": 10,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 12,
+  "genre": "Party",
+  "tags": [
+   "word",
+   "teams",
+   "electronic timer"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "word-teasers-riddles",
+  "name": "Word Teasers: Riddles",
+  "minPlayers": 1,
+  "maxPlayers": 10,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 8,
+  "genre": "Trivia",
+  "tags": [
+   "riddles",
+   "brain teasers",
+   "travel"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": ""
+ },
+ {
+  "id": "relative-insanity",
+  "name": "Relative Insanity",
+  "minPlayers": 4,
+  "maxPlayers": 12,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 14,
+  "genre": "Party",
+  "tags": [
+   "family",
+   "humor"
+  ],
+  "photo": "IMG_10000141138",
+  "notes": ""
+ },
+ {
+  "id": "the-couples-game-thats-actually-fun",
+  "name": "The Couples Game That's Actually Fun",
+  "minPlayers": 4,
+  "maxPlayers": 8,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 17,
+  "genre": "Party",
+  "tags": [
+   "couples",
+   "know each other"
+  ],
+  "photo": "IMG_10000141138",
+  "notes": ""
+ },
+ {
+  "id": "family-night-coaster-game",
+  "name": "Family Night! Coaster Game",
+  "minPlayers": 2,
+  "maxPlayers": 10,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 8,
+  "genre": "Party",
+  "tags": [
+   "conversation",
+   "coasters"
+  ],
+  "photo": "IMG_10000141138",
+  "notes": ""
+ },
+ {
+  "id": "do-you-really-know-your-family",
+  "name": "Do You Really Know Your Family?",
+  "minPlayers": 2,
+  "maxPlayers": 10,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 8,
+  "genre": "Trivia",
+  "tags": [
+   "family",
+   "know each other"
+  ],
+  "photo": "IMG_10000141136",
+  "notes": ""
+ },
+ {
+  "id": "hot-ones-truth-or-dab",
+  "name": "Hot Ones: Truth or Dab",
+  "minPlayers": 2,
+  "maxPlayers": 10,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 18,
+  "genre": "Party",
+  "tags": [
+   "adults only",
+   "hot sauce",
+   "truth or dare"
+  ],
+  "photo": "IMG_10000141136",
+  "notes": ""
+ },
+ {
+  "id": "who-killed-mia",
+  "name": "Who Killed Mia?",
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "minTime": 60,
+  "maxTime": 120,
+  "minAge": 14,
+  "genre": "Puzzle",
+  "tags": [
+   "murder mystery",
+   "co-op",
+   "digital"
+  ],
+  "photo": "IMG_10000141137",
+  "notes": ""
+ },
+ {
+  "id": "the-princess-bride-prepare-to-die",
+  "name": "The Princess Bride: Prepare to Die!",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 13,
+  "genre": "Card",
+  "tags": [
+   "Princess Bride",
+   "take-that"
+  ],
+  "photo": "IMG_10000141135",
+  "notes": ""
+ },
+ {
+  "id": "trivial-pursuit",
+  "name": "Trivial Pursuit",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 90,
+  "maxTime": 90,
+  "minAge": 12,
+  "genre": "Trivia",
+  "tags": [
+   "classic",
+   "trivia"
+  ],
+  "photo": "IMG_10000141130",
+  "notes": ""
+ },
+ {
+  "id": "the-trivia-game-old-school-vs-new-school",
+  "name": "The Trivia Game: Old School vs New School",
+  "minPlayers": 2,
+  "maxPlayers": 12,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 12,
+  "genre": "Trivia",
+  "tags": [
+   "teams",
+   "generations"
+  ],
+  "photo": "IMG_10000141128",
+  "notes": ""
+ },
+ {
+  "id": "are-you-smarter-than-a-5th-grader",
+  "name": "Are You Smarter Than a 5th Grader?",
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 8,
+  "genre": "Trivia",
+  "tags": [
+   "kids vs adults",
+   "TV show"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": ""
+ },
+ {
+  "id": "beat-the-parents",
+  "name": "Beat the Parents",
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 6,
+  "genre": "Trivia",
+  "tags": [
+   "kids vs adults",
+   "teams"
+  ],
+  "photo": "IMG_10000141126",
+  "notes": ""
+ },
+ {
+  "id": "bananagrams",
+  "name": "Bananagrams",
+  "minPlayers": 1,
+  "maxPlayers": 8,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 7,
+  "genre": "Word",
+  "tags": [
+   "word",
+   "quick",
+   "travel"
+  ],
+  "photo": "IMG_10000141138",
+  "notes": ""
+ },
+ {
+  "id": "scrabble",
+  "name": "Scrabble",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 60,
+  "maxTime": 90,
+  "minAge": 8,
+  "genre": "Word",
+  "tags": [
+   "word",
+   "classic"
+  ],
+  "photo": "IMG_10000141132",
+  "notes": "Three regular copies"
+ },
+ {
+  "id": "scrabble-deluxe-edition",
+  "name": "Scrabble Deluxe Edition",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 60,
+  "maxTime": 90,
+  "minAge": 8,
+  "genre": "Word",
+  "tags": [
+   "word",
+   "classic",
+   "turntable board"
+  ],
+  "photo": "IMG_10000141132",
+  "notes": ""
+ },
+ {
+  "id": "scrabble-junior",
+  "name": "Scrabble Junior",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 5,
+  "genre": "Kids",
+  "tags": [
+   "word",
+   "early reader"
+  ],
+  "photo": "IMG_10000141132",
+  "notes": ""
+ },
+ {
+  "id": "scrabble-slam",
+  "name": "Scrabble Slam",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 10,
+  "maxTime": 10,
+  "minAge": 8,
+  "genre": "Word",
+  "tags": [
+   "word",
+   "card game",
+   "quick"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": ""
+ },
+ {
+  "id": "ion-card-and-dice-game",
+  "name": "ION: Card & Dice Game",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 10,
+  "genre": "Card",
+  "tags": [
+   "dice"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": ""
+ },
+ {
+  "id": "farkle",
+  "name": "Farkle",
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 8,
+  "genre": "Classic",
+  "tags": [
+   "dice",
+   "push your luck",
+   "travel"
+  ],
+  "photo": "IMG_10000141128",
+  "notes": ""
+ },
+ {
+  "id": "uno",
+  "name": "Uno",
+  "minPlayers": 2,
+  "maxPlayers": 10,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 7,
+  "genre": "Card",
+  "tags": [
+   "classic",
+   "quick",
+   "travel"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "uno-go",
+  "name": "Uno Go!",
+  "minPlayers": 2,
+  "maxPlayers": 10,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 7,
+  "genre": "Card",
+  "tags": [
+   "classic",
+   "quick",
+   "travel"
+  ],
+  "photo": "IMG_10000141135",
+  "notes": ""
+ },
+ {
+  "id": "phase-10",
+  "name": "Phase 10",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 45,
+  "maxTime": 45,
+  "minAge": 7,
+  "genre": "Card",
+  "tags": [
+   "rummy",
+   "classic"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": ""
+ },
+ {
+  "id": "mahjong",
+  "name": "Mahjong",
+  "minPlayers": 4,
+  "maxPlayers": 4,
+  "minTime": 60,
+  "maxTime": 120,
+  "minAge": 12,
+  "genre": "Classic",
+  "tags": [
+   "tiles",
+   "classic"
+  ],
+  "photo": "IMG_10000141137",
+  "notes": ""
+ },
+ {
+  "id": "double-fifteen-dominoes-mexican-train",
+  "name": "Double Fifteen Dominoes (Mexican Train)",
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "minTime": 45,
+  "maxTime": 90,
+  "minAge": 8,
+  "genre": "Classic",
+  "tags": [
+   "dominoes",
+   "trains"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": "Cardinal color-dot set"
+ },
+ {
+  "id": "professional-dominoes",
+  "name": "Professional Dominoes",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 8,
+  "genre": "Classic",
+  "tags": [
+   "dominoes"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": "Puremco extra thick"
+ },
+ {
+  "id": "chess-and-checkers",
+  "name": "Chess & Checkers",
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 6,
+  "genre": "Classic",
+  "tags": [
+   "two-player",
+   "abstract"
+  ],
+  "photo": "IMG_10000141126",
+  "notes": "Wooden board set"
+ },
+ {
+  "id": "poker-500-chip-set",
+  "name": "Poker (500-chip set)",
+  "minPlayers": 2,
+  "maxPlayers": 10,
+  "minTime": 60,
+  "maxTime": 180,
+  "minAge": 12,
+  "genre": "Classic",
+  "tags": [
+   "poker",
+   "chips",
+   "casino"
+  ],
+  "photo": "IMG_10000141134",
+  "notes": ""
+ },
+ {
+  "id": "roulette-set",
+  "name": "Roulette Set",
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 12,
+  "genre": "Classic",
+  "tags": [
+   "casino"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": ""
+ },
+ {
+  "id": "playing-cards-bicycle-and-others",
+  "name": "Playing Cards (Bicycle & others)",
+  "minPlayers": 1,
+  "maxPlayers": 10,
+  "minTime": 10,
+  "maxTime": 120,
+  "minAge": 5,
+  "genre": "Classic",
+  "tags": [
+   "card games",
+   "travel"
+  ],
+  "photo": "IMG_10000141129",
+  "notes": "Lots of decks: Bicycle, Club Casino, Theory11"
+ },
+ {
+  "id": "go-fish",
+  "name": "Go Fish",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 4,
+  "genre": "Kids",
+  "tags": [
+   "card game",
+   "early learner"
+  ],
+  "photo": "IMG_10000141135",
+  "notes": ""
+ },
+ {
+  "id": "the-very-hungry-caterpillar-game",
+  "name": "The Very Hungry Caterpillar Game",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 3,
+  "genre": "Kids",
+  "tags": [
+   "preschool"
+  ],
+  "photo": "IMG_10000141124",
+  "notes": ""
+ },
+ {
+  "id": "cootie",
+  "name": "Cootie",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 3,
+  "genre": "Kids",
+  "tags": [
+   "preschool",
+   "dice",
+   "building"
+  ],
+  "photo": "IMG_10000141124",
+  "notes": ""
+ },
+ {
+  "id": "pop-the-pig",
+  "name": "Pop the Pig",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 4,
+  "genre": "Kids",
+  "tags": [
+   "preschool",
+   "silly"
+  ],
+  "photo": "IMG_10000141124",
+  "notes": ""
+ },
+ {
+  "id": "operation",
+  "name": "Operation",
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 6,
+  "genre": "Kids",
+  "tags": [
+   "dexterity",
+   "classic"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": ""
+ },
+ {
+  "id": "pie-face",
+  "name": "Pie Face",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "minTime": 15,
+  "maxTime": 15,
+  "minAge": 5,
+  "genre": "Kids",
+  "tags": [
+   "silly",
+   "messy",
+   "push your luck"
+  ],
+  "photo": "IMG_10000141128",
+  "notes": ""
+ },
+ {
+  "id": "richard-scarrys-busytown",
+  "name": "Richard Scarry's Busytown",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "minTime": 30,
+  "maxTime": 30,
+  "minAge": 3,
+  "genre": "Kids",
+  "tags": [
+   "co-op",
+   "seek and find",
+   "preschool"
+  ],
+  "photo": "IMG_10000141127",
+  "notes": ""
+ },
+ {
+  "id": "guess-who-superhero-squad",
+  "name": "Guess Who? Superhero Squad",
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 6,
+  "genre": "Kids",
+  "tags": [
+   "deduction",
+   "two-player",
+   "Marvel"
+  ],
+  "photo": "IMG_10000141131",
+  "notes": ""
+ },
+ {
+  "id": "mini-frisbee-golf",
+  "name": "Mini Frisbee Golf",
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "minTime": 20,
+  "maxTime": 20,
+  "minAge": 6,
+  "genre": "Active",
+  "tags": [
+   "outdoor",
+   "active"
+  ],
+  "photo": "IMG_10000141123",
+  "notes": "Wham-O"
+ }
+]

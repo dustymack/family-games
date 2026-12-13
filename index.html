@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Game Night</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎲</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🎲 Family Game Night</h1>
+  <nav>
+    <button data-tab="play" class="active">What to play</button>
+    <button data-tab="rate">Rate games</button>
+    <button data-tab="games">All games</button>
+    <button data-tab="add">Add a game</button>
+  </nav>
+</header>
+<div id="banner" hidden></div>
+<main>
+  <section id="tab-play" class="tab active">
+    <p class="lead">Pick who's playing and we'll find the games everyone loves.</p>
+    <div class="card">
+      <h3>Who's playing?</h3>
+      <div id="who" class="chips"></div>
+      <div class="row">
+        <label>Extra guests (didn't rate) <input type="number" id="guests" min="0" max="20" value="0"></label>
+        <label>Time we have
+          <select id="maxtime"><option value="">Any</option><option>15</option><option>30</option><option>60</option><option>90</option><option>120</option></select> min
+        </label>
+        <label>Youngest player's age <input type="number" id="youngest" min="0" max="99" placeholder="any"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="fitcount" checked> Only games that fit this many players</label>
+    </div>
+    <div id="picks"></div>
+  </section>
+
+  <section id="tab-rate" class="tab">
+    <div class="card">
+      <label>Your name
+        <select id="me"></select>
+      </label>
+      <span id="newname-wrap" hidden><input id="newname" placeholder="Type your name"> <button id="newname-ok" class="primary">OK</button></span>
+      <p class="hint">Tap a tier for each game you know. <b>S</b> = favourite ever, <b>A</b> = love it, <b>B</b> = like it, <b>C</b> = it's OK, <b>D</b> = rather not, <b>F</b> = never again. <b>?</b> = haven't played. Saves automatically.</p>
+      <div class="row">
+        <input id="rate-search" type="search" placeholder="Search games…">
+        <label class="check"><input type="checkbox" id="only-unrated"> Only show games I haven't rated</label>
+      </div>
+      <p id="rate-progress" class="hint"></p>
+    </div>
+    <details class="card" id="mytier-wrap"><summary>See my tier list</summary><div id="mytier"></div></details>
+    <div id="rate-list"></div>
+  </section>
+
+  <section id="tab-games" class="tab">
+    <div class="card row">
+      <input id="g-search" type="search" placeholder="Search name or tag…">
+      <select id="g-genre"><option value="">All types</option></select>
+      <label>Players <input type="number" id="g-players" min="1" max="20" placeholder="any"></label>
+      <select id="g-sort"><option value="name">A–Z</option><option value="score">Family favourites</option><option value="time">Shortest first</option></select>
+    </div>
+    <p id="g-count" class="hint"></p>
+    <div id="game-grid" class="grid"></div>
+  </section>
+
+  <section id="tab-add" class="tab">
+    <div class="card">
+      <h3>Add a game</h3>
+      <p class="hint">Got a new game? Add it here and it shows up for everyone to rate.</p>
+      <form id="add-form">
+        <label>Name <input name="name" required></label>
+        <div class="row">
+          <label>Players <input name="minPlayers" type="number" min="1" placeholder="min" style="width:5em"> to <input name="maxPlayers" type="number" min="1" placeholder="max" style="width:5em"></label>
+          <label>Minutes <input name="maxTime" type="number" min="1" style="width:6em"></label>
+          <label>Ages <input name="minAge" type="number" min="0" style="width:5em">+</label>
+        </div>
+        <label>Type <select name="genre"></select></label>
+        <label>Tags (comma separated) <input name="tags" placeholder="e.g. co-op, quick, word"></label>
+        <label>Notes <input name="notes"></label>
+        <button class="primary" type="submit">Add game</button>
+        <span id="add-status"></span>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>Game details are a starting point from BoardGameGeek-style info; tap a game's link to read more.</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
