@@ -2,6 +2,7 @@
 const API = (window.FAMILY_GAMES_CONFIG || {}).API_URL || "";
 const TIERS = ["S","A","B","C","D","F"];
 const POINTS = {S:5,A:4,B:3,C:2,D:1,F:0};
+const TIER_LABELS = {S:"Best game ever",A:"Love it",B:"Like it",C:"It's okay",D:"Prefer not to",F:"Never will","?":"Haven't played"};
 const GENRES = ["Party","Family","Strategy","Cooperative","Card","Word","Trivia","Puzzle","Classic","Kids","Active","RPG"];
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -65,6 +66,9 @@ const fmtTime = g => g.maxTime == null ? "" : (g.minTime && g.minTime !== g.maxT
 const fmtAge = g => g.minAge == null ? "" : `${g.minAge}+`;
 const facts = g => [fmtPlayers(g), fmtTime(g), fmtAge(g)].filter(Boolean).join(" · ");
 const bggLink = g => `https://boardgamegeek.com/geeksearch.php?action=search&objecttype=boardgame&q=${encodeURIComponent(g.name.replace(/\(.*?\)/g,""))}`;
+const imgFor = g => g.image || (g.photo ? `images/${g.id}.jpg` : "");
+const thumb = (g, cls) => { const u = imgFor(g); return u ? `<img class="${cls}" src="${esc(u)}" alt="" loading="lazy">` : `<div class="${cls} noimg">🎲</div>`; };
+const legendHTML = () => `<div class="legend">${TIERS.concat("?").map(t => `<span><b class="t-${t==="?"?"Q":t}">${t}</b> ${TIER_LABELS[t]}</span>`).join("")}</div>`;
 const tierBadge = t => `<span class="badge t-${t === "?" ? "Q" : t}">${t}</span>`;
 function groupScore(g, who) {
   const vals = who.map(p => ratings[p]?.[g.id]).filter(t => t && t !== "?").map(t => POINTS[t]);
@@ -121,9 +125,9 @@ function renderPlay() {
     list.slice(0, 15).map((x,i) => {
       const loved = x.known === who.length && x.min >= 4 ? ` <span class="tag">⭐ everyone loves it</span>` : "";
       const veto = x.min != null && x.min <= 1 ? ` <span class="tag" style="background:#fde8e8;color:#9b2c2c">someone's not keen</span>` : "";
-      return `<div class="card pick"><div class="rank">${i+1}</div><div>
+      return `<div class="card pick"><div class="rank">${i+1}</div>${thumb(x.g,"pthumb")}<div>
         <b>${esc(x.g.name)}</b>${loved}${veto}<div class="hint" style="margin:2px 0">${esc(facts(x.g))} · ${esc(x.g.genre)}</div>
-        <div class="who">${who.map((p,j) => { const t = x.ts[j] || "–"; return `<span class="t-${t==="?"?"Q":t==="–"?"Q":t}">${esc(p)} ${t}</span>`; }).join("")}</div>
+        <div class="who">${who.map((p,j) => { const t = x.ts[j] || "–"; return `<span class="t-${t==="?"?"Q":t==="–"?"Q":t}" title="${esc(TIER_LABELS[t] || "Not rated yet")}">${esc(p)} ${t}</span>`; }).join("")}</div>
       </div></div>`;
     }).join("");
 }
@@ -159,8 +163,8 @@ function renderRate() {
       .sort((a,b) => a.name.localeCompare(b.name));
     if (!gs.length) continue;
     html += `<div class="card"><h3 class="genre-h">${esc(genre)}</h3>` + gs.map(g => `
-      <div class="game-row"><div><div>${esc(g.name)}</div><div class="meta">${esc(facts(g))}</div></div>
-      <div class="tiers" data-id="${esc(g.id)}">${TIERS.concat("?").map(t => `<button data-t="${t}" class="${mine[g.id]===t ? "on t-"+(t==="?"?"Q":t) : ""}" title="${t==="?"?"Haven't played":t}">${t}</button>`).join("")}</div></div>`).join("") + `</div>`;
+      <div class="game-row"><div class="gname">${thumb(g,"rthumb")}<div><div>${esc(g.name)}</div><div class="meta">${esc(facts(g))}</div></div></div>
+      <div class="tiers" data-id="${esc(g.id)}">${TIERS.concat("?").map(t => `<button data-t="${t}" class="${mine[g.id]===t ? "on t-"+(t==="?"?"Q":t) : ""}" title="${t} = ${TIER_LABELS[t]}">${t}</button>`).join("")}</div></div>`).join("") + `</div>`;
   }
   $("#rate-list").innerHTML = html || `<p class="hint">Nothing left to rate here. 🎉</p>`;
   $("#rate-list").querySelectorAll(".tiers button").forEach(b => b.onclick = async () => {
@@ -181,7 +185,7 @@ function renderMyTier() {
   const mine = ratings[me] || {};
   $("#mytier").innerHTML = `<div class="tierlist">` + TIERS.map(t => {
     const gs = games.filter(g => mine[g.id] === t).map(g => `<span>${esc(g.name)}</span>`).join("");
-    return `<div class="lvl"><b class="t-${t}">${t}</b><div>${gs}</div></div>`;
+    return `<div class="lvl"><b class="t-${t}" title="${TIER_LABELS[t]}">${t}</b><div><i class="hint" style="width:100%;margin:0">${TIER_LABELS[t]}</i>${gs}</div></div>`;
   }).join("") + `</div>`;
 }
 
@@ -201,7 +205,7 @@ function renderGames() {
   $("#game-grid").innerHTML = gs.map(g => {
     const s = sc.get(g.id), t = scoreToTier(s);
     const n = all.filter(p => ratings[p]?.[g.id] && ratings[p][g.id] !== "?").length;
-    return `<div class="g"><h4>${esc(g.name)} ${t ? tierBadge(t) : ""}</h4>
+    return `<div class="g">${thumb(g,"gimg")}<h4>${esc(g.name)} ${t ? tierBadge(t) : ""}</h4>
       <div class="facts">${esc(facts(g))}</div>
       <div class="facts">${esc(g.genre)}${n ? ` · family rating from ${n} ${n===1?"person":"people"}` : ""}</div>
       ${g.notes ? `<div class="facts"><i>${esc(g.notes)}</i></div>` : ""}
@@ -224,6 +228,7 @@ $("#add-form").onsubmit = async e => {
   } catch (err) { $("#add-status").textContent = "⚠️ Couldn't save. Try again."; }
 };
 
+document.querySelectorAll(".legend-slot").forEach(el => el.innerHTML = legendHTML());
 function render() { renderPlay(); renderRate(); renderGames(); }
 load().then(render).catch(e => banner("Something went wrong loading the games: " + e.message));
 })();

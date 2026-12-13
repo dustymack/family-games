@@ -27,3 +27,8 @@ because its id (made from the name) is what links ratings to the game.
 4. Copy the **Web app URL** (ends in `/exec`) into `config.js` as `API_URL`.
 
 If you change `Code.gs` later, use **Deploy → Manage deployments → Edit → New version** so the URL stays the same.
+
+## Pictures
+
+`images/<game-id>.jpg` are cropped from our own shelf photos (crop boxes in `scripts/photo_crops.txt`).
+To use a nicer picture for a game, drop a new `images/<game-id>.jpg` in, or add an `"image": "https://..."` field to that game.
