@@ -33,6 +33,13 @@
       </div>
       <label class="check"><input type="checkbox" id="fitcount" checked> Only games that fit this many players</label>
     </div>
+    <div class="card spin" id="spin-card" hidden>
+      <h3>Can't decide? Spin it!</h3>
+      <p class="hint">The wheel holds the top 8 matches. Bigger slices are games your group likes more.</p>
+      <div class="wheel-wrap"><div class="pointer">▼</div><canvas id="wheel" width="340" height="340"></canvas></div>
+      <button id="spin-btn" class="primary big">Spin!</button>
+      <div id="spin-result">&nbsp;</div>
+    </div>
     <div class="legend-slot card"></div>
     <div id="picks"></div>
   </section>

@@ -102,7 +102,7 @@ function renderPlay() {
   const maxT = Number($("#maxtime").value) || 0;
   const young = $("#youngest").value === "" ? null : Number($("#youngest").value);
   const fit = $("#fitcount").checked;
-  if (!who.length) { $("#picks").innerHTML = `<p class="hint">Tap the names of everyone who's playing.</p>`; return; }
+  if (!who.length) { $("#picks").innerHTML = `<p class="hint">Tap the names of everyone who's playing.</p>`; setWheel([]); return; }
   const list = games.filter(g => {
     if (fit && count && g.minPlayers != null && (count < g.minPlayers || count > g.maxPlayers)) return false;
     if (maxT && g.maxTime != null && (g.minTime || g.maxTime) > maxT) return false;
@@ -120,7 +120,8 @@ function renderPlay() {
     const score = 0.65*fAvg + 0.35*Math.min(...filled);
     return {g, ts, avg, min, known:known.length, score};
   }).filter(x => x.known > 0).sort((a,b) => b.score - a.score || b.known - a.known);
-  if (!list.length) { $("#picks").innerHTML = `<p class="hint">No rated games match. Try loosening the filters.</p>`; return; }
+  if (!list.length) { $("#picks").innerHTML = `<p class="hint">No rated games match. Try loosening the filters.</p>`; setWheel([]); return; }
+  setWheel(list.slice(0, 8));
   $("#picks").innerHTML = `<p class="hint">${list.length} games fit ${count} player${count===1?"":"s"}. Best matches first.</p>` +
     list.slice(0, 15).map((x,i) => {
       const loved = x.known === who.length && x.min >= 4 ? ` <span class="tag">⭐ everyone loves it</span>` : "";
@@ -131,6 +132,59 @@ function renderPlay() {
       </div></div>`;
     }).join("");
 }
+// ---------- spinner ----------
+const WHEEL_COLORS = ["#e45858","#f0954a","#f2c94c","#7cc47f","#4fb3a9","#6aa6d8","#9b8fc7","#d77fb3"];
+let wheel = [], wheelAngle = 0, spinning = false;
+function setWheel(items) {
+  // Slice size grows with how well the group likes the game, so favourites come up more often.
+  wheel = items.map(x => ({g:x.g, w:Math.pow(Math.max(0.3, x.score - 1), 2)}));
+  $("#spin-card").hidden = wheel.length < 2;
+  if (!spinning) drawWheel();
+}
+function drawWheel() {
+  const c = $("#wheel"), ctx = c.getContext("2d"), r = c.width / 2;
+  ctx.clearRect(0, 0, c.width, c.height);
+  const total = wheel.reduce((a, x) => a + x.w, 0); let a = wheelAngle;
+  wheel.forEach((x, i) => {
+    const sweep = x.w / total * Math.PI * 2;
+    ctx.beginPath(); ctx.moveTo(r, r); ctx.arc(r, r, r - 4, a, a + sweep); ctx.closePath();
+    ctx.fillStyle = WHEEL_COLORS[i % WHEEL_COLORS.length]; ctx.fill();
+    ctx.strokeStyle = "#fff"; ctx.lineWidth = 3; ctx.stroke();
+    ctx.save(); ctx.translate(r, r); ctx.rotate(a + sweep / 2); ctx.textAlign = "right"; ctx.fillStyle = "#fff";
+    ctx.font = "bold 13px system-ui, sans-serif"; ctx.shadowColor = "rgba(0,0,0,.45)"; ctx.shadowBlur = 3;
+    let label = x.g.name; if (label.length > 20) label = label.slice(0, 19) + "…";
+    ctx.fillText(label, r - 16, 5); ctx.restore();
+    a += sweep;
+  });
+  ctx.beginPath(); ctx.arc(r, r, 26, 0, Math.PI * 2); ctx.fillStyle = "#fff"; ctx.fill();
+  ctx.font = "26px system-ui"; ctx.textAlign = "center"; ctx.fillText("🎲", r, r + 9);
+}
+function spin() {
+  if (spinning || wheel.length < 2) return;
+  spinning = true; $("#spin-result").innerHTML = "&nbsp;"; $("#spin-btn").disabled = true;
+  const total = wheel.reduce((a, x) => a + x.w, 0);
+  let pick = Math.random() * total, idx = 0;
+  while (pick > wheel[idx].w) { pick -= wheel[idx].w; idx++; }
+  // Where the chosen slice sits relative to the wheel's start, plus a random spot inside it.
+  const before = wheel.slice(0, idx).reduce((a, x) => a + x.w, 0) / total * Math.PI * 2;
+  const sweep = wheel[idx].w / total * Math.PI * 2;
+  const inside = before + sweep * (0.15 + Math.random() * 0.7);
+  const pointer = -Math.PI / 2;                       // arrow at the top
+  const start = wheelAngle, turns = 5 + Math.floor(Math.random() * 3);
+  let end = pointer - inside; while (end < start) end += Math.PI * 2; end += turns * Math.PI * 2;
+  const t0 = performance.now(), dur = 4200;
+  const step = now => {
+    const t = Math.min(1, (now - t0) / dur), ease = 1 - Math.pow(1 - t, 4);
+    wheelAngle = start + (end - start) * ease; drawWheel();
+    if (t < 1) return requestAnimationFrame(step);
+    wheelAngle %= Math.PI * 2; spinning = false; $("#spin-btn").disabled = false;
+    const g = wheel[idx].g;
+    $("#spin-result").innerHTML = `🎉 Tonight's game: <b>${esc(g.name)}</b><div class="hint">${esc(facts(g))}</div>`;
+  };
+  requestAnimationFrame(step);
+}
+$("#spin-btn").onclick = spin;
+
 ["#guests","#maxtime","#youngest","#fitcount"].forEach(s => $(s).addEventListener("input", renderPlay));
 
 // ---------- rate ----------
