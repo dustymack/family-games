@@ -30,5 +30,5 @@ If you change `Code.gs` later, use **Deploy → Manage deployments → Edit → 
 
 ## Pictures
 
-`images/<game-id>.jpg` are cropped from our own shelf photos (crop boxes in `scripts/photo_crops.txt`).
+`images/<game-id>.jpg` is box cover art where a matching edition was found online (sources in `scripts/cover_sources.txt`); the rest are cropped from our own shelf photos (crop boxes in `scripts/photo_crops.txt`).
 To use a nicer picture for a game, drop a new `images/<game-id>.jpg` in, or add an `"image": "https://..."` field to that game.

@@ -1,0 +1,11 @@
+# Cover art downloaded over the shelf-photo crop: id | source image
+# Games not listed here still use a crop of the shelf photos (see photo_crops.txt).
+dominion | https://upload.wikimedia.org/wikipedia/en/b/b5/Dominion_game.jpg
+exploding-kittens | https://upload.wikimedia.org/wikipedia/en/a/a6/Exploding_Kittens.png
+kingdomino | https://upload.wikimedia.org/wikipedia/en/a/a3/Kingdomino_Box_Cover.png
+pandemic | https://upload.wikimedia.org/wikipedia/en/3/36/Pandemic_game.jpg
+qwirkle | https://upload.wikimedia.org/wikipedia/en/9/97/Qwirkle_Box.png
+scattergories | https://upload.wikimedia.org/wikipedia/en/a/a7/ScattergoriesBox.jpg
+ticket-to-ride | https://upload.wikimedia.org/wikipedia/en/9/92/Ticket_to_Ride_Board_Game_Box_EN.jpg
+trivial-pursuit | https://upload.wikimedia.org/wikipedia/commons/7/7d/Trivial_pursuit_classic_edition_cover.jpg
+werewords | https://upload.wikimedia.org/wikipedia/en/2/29/Werewords_smallsize.jpg
